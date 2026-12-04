@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gestión de estudiantes</title>
+    <style>
+        body {
+            background-color: chartreuse;
+            color: dimgrey;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            color: black;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Gestión de estudiantes</h1>
+    <form action="bd" method="get">
+        <label for="consulta">Consulta Alumnos</label>
+        <input type="text" id="consulta" name="consultasql" value="SELECT * FROM alumnos" size="40">
+        <button type="submit">Ejecutar</button>
+    </form>
+</body>
+</html>
